@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>HaberAtlas</title>
+    <link>https://haberatlas-site.vercel.app/</link>
+    <description>Türkiye ve dünyadan son dakika gelişmeleri</description>
+    <language>tr</language>
+    <item>
+      <title>HaberAtlas yayında!</title>
+      <link>https://haberatlas-site.vercel.app/</link>
+      <pubDate>Sat, 26 Dec 2026 14:00:00 +0300</pubDate>
+      <description>Sitemiz resmi olarak açıldı. Yakında gündem, ekonomi, teknoloji, bilim ve spor haberleri burada yer alacak.</description>
+    </item>
+    <item>
+      <title>Hoş geldiniz</title>
+      <link>https://haberatlas-site.vercel.app/</link>
+      <pubDate>Sat, 26 Dec 2026 13:00:00 +0300</pubDate>
+      <description>Kaynaklı, hızlı ve tarafsız haber anlayışıyla sizlerle olacağız.</description>
+    </item>
+  </channel>
+</rss>
